@@ -1,4 +1,3 @@
-import math
 import unittest
 import circle
 import rectangle
@@ -8,35 +7,35 @@ import triangle
 class CircleTestCase(unittest.TestCase):
     def test_area_int(self):
         res = circle.area(5)
-        self.assertAlmostEqual(res, math.pi * 25)
+        self.assertEqual(res, 78.53981633974483)
 
     def test_area_one(self):
         res = circle.area(1)
-        self.assertAlmostEqual(res, math.pi)
+        self.assertEqual(res, 3.141592653589793)
 
     def test_area_two(self):
         res = circle.area(2)
-        self.assertAlmostEqual(res, math.pi * 4)
+        self.assertEqual(res, 12.566370614359172)
 
     def test_area_ten(self):
         res = circle.area(10)
-        self.assertAlmostEqual(res, math.pi * 100)
+        self.assertEqual(res, 314.1592653589793)
 
     def test_area_float(self):
         res = circle.area(2.5)
-        self.assertAlmostEqual(res, math.pi * 6.25)
+        self.assertEqual(res, 19.634954084936208)
 
     def test_area_half(self):
         res = circle.area(0.5)
-        self.assertAlmostEqual(res, math.pi * 0.25)
+        self.assertEqual(res, 0.7853981633974483)
 
     def test_area_small(self):
         res = circle.area(0.001)
-        self.assertAlmostEqual(res, math.pi * 0.000001)
+        self.assertEqual(res, 3.1415926535897933e-06)
 
     def test_area_big(self):
         res = circle.area(1000)
-        self.assertAlmostEqual(res, math.pi * 1000000)
+        self.assertEqual(res, 3141592.653589793)
 
     def test_area_zero(self):
         res = circle.area(0)
@@ -68,35 +67,35 @@ class CircleTestCase(unittest.TestCase):
 
     def test_perimeter_int(self):
         res = circle.perimeter(5)
-        self.assertAlmostEqual(res, math.pi * 10)
+        self.assertEqual(res, 31.41592653589793)
 
     def test_perimeter_one(self):
         res = circle.perimeter(1)
-        self.assertAlmostEqual(res, math.pi * 2)
+        self.assertEqual(res, 6.283185307179586)
 
     def test_perimeter_two(self):
         res = circle.perimeter(2)
-        self.assertAlmostEqual(res, math.pi * 4)
+        self.assertEqual(res, 12.566370614359172)
 
     def test_perimeter_ten(self):
         res = circle.perimeter(10)
-        self.assertAlmostEqual(res, math.pi * 20)
+        self.assertEqual(res, 62.83185307179586)
 
     def test_perimeter_float(self):
         res = circle.perimeter(2.5)
-        self.assertAlmostEqual(res, math.pi * 5)
+        self.assertEqual(res, 15.707963267948966)
 
     def test_perimeter_half(self):
         res = circle.perimeter(0.5)
-        self.assertAlmostEqual(res, math.pi)
+        self.assertEqual(res, 3.141592653589793)
 
     def test_perimeter_small(self):
         res = circle.perimeter(0.001)
-        self.assertAlmostEqual(res, math.pi * 0.002)
+        self.assertEqual(res, 0.006283185307179587)
 
     def test_perimeter_big(self):
         res = circle.perimeter(1000000)
-        self.assertAlmostEqual(res, math.pi * 2000000)
+        self.assertEqual(res, 6283185.307179586)
 
     def test_perimeter_zero(self):
         res = circle.perimeter(0)
@@ -146,15 +145,15 @@ class SquareTestCase(unittest.TestCase):
 
     def test_area_float(self):
         res = square.area(2.5)
-        self.assertAlmostEqual(res, 6.25)
+        self.assertEqual(res, 6.25)
 
     def test_area_half(self):
         res = square.area(0.5)
-        self.assertAlmostEqual(res, 0.25)
+        self.assertEqual(res, 0.25)
 
     def test_area_small(self):
         res = square.area(0.001)
-        self.assertAlmostEqual(res, 0.000001)
+        self.assertEqual(res, 0.000001)
 
     def test_area_big(self):
         res = square.area(1000000)
@@ -206,15 +205,15 @@ class SquareTestCase(unittest.TestCase):
 
     def test_perimeter_float(self):
         res = square.perimeter(2.5)
-        self.assertAlmostEqual(res, 10)
+        self.assertEqual(res,10)
 
     def test_perimeter_half(self):
         res = square.perimeter(0.5)
-        self.assertAlmostEqual(res, 2)
+        self.assertEqual(res, 2)
 
     def test_perimeter_small(self):
         res = square.perimeter(0.001)
-        self.assertAlmostEqual(res, 0.004)
+        self.assertEqual(res, 0.004)
 
     def test_perimeter_big(self):
         res = square.perimeter(1000000)
@@ -268,15 +267,15 @@ class RectangleTestCase(unittest.TestCase):
 
     def test_area_float(self):
         res = rectangle.area(2.5, 4.5)
-        self.assertAlmostEqual(res, 11.25)
+        self.assertEqual(res, 11.25)
 
     def test_area_int_float(self):
         res = rectangle.area(3, 1.5)
-        self.assertAlmostEqual(res, 4.5)
+        self.assertEqual(res, 4.5)
 
     def test_area_small(self):
         res = rectangle.area(0.001, 0.002)
-        self.assertAlmostEqual(res, 0.000002)
+        self.assertEqual(res, 0.000002)
 
     def test_area_big(self):
         res = rectangle.area(1000000, 1000000)
@@ -320,15 +319,15 @@ class RectangleTestCase(unittest.TestCase):
 
     def test_perimeter_float(self):
         res = rectangle.perimeter(2.5, 4.5)
-        self.assertAlmostEqual(res, 14)
+        self.assertEqual(res, 14)
 
     def test_perimeter_int_float(self):
         res = rectangle.perimeter(3, 1.5)
-        self.assertAlmostEqual(res, 9)
+        self.assertEqual(res, 9)
 
     def test_perimeter_small(self):
         res = rectangle.perimeter(0.001, 0.002)
-        self.assertAlmostEqual(res, 0.006)
+        self.assertEqual(res, 0.006)
 
     def test_perimeter_big(self):
         res = rectangle.perimeter(1000000, 1000000)
@@ -362,11 +361,11 @@ class TriangleTestCase(unittest.TestCase):
 
     def test_area_one(self):
         res = triangle.area(1, 1)
-        self.assertAlmostEqual(res, 0.5)
+        self.assertEqual(res, 0.5)
 
     def test_area_odd(self):
         res = triangle.area(3, 5)
-        self.assertAlmostEqual(res, 7.5)
+        self.assertEqual(res, 7.5)
 
     def test_area_ten(self):
         res = triangle.area(10, 20)
@@ -374,15 +373,15 @@ class TriangleTestCase(unittest.TestCase):
 
     def test_area_float(self):
         res = triangle.area(2.5, 4.0)
-        self.assertAlmostEqual(res, 5)
+        self.assertEqual(res, 5)
 
     def test_area_int_float(self):
         res = triangle.area(4, 1.5)
-        self.assertAlmostEqual(res, 3)
+        self.assertEqual(res, 3)
 
     def test_area_small(self):
         res = triangle.area(0.001, 0.002)
-        self.assertAlmostEqual(res, 0.000001)
+        self.assertEqual(res, 0.000001)
 
     def test_area_big(self):
         res = triangle.area(1000000, 1000000)
@@ -426,11 +425,11 @@ class TriangleTestCase(unittest.TestCase):
 
     def test_perimeter_float(self):
         res = triangle.perimeter(2.5, 3.5, 4.5)
-        self.assertAlmostEqual(res, 10.5)
+        self.assertEqual(res, 10.5)
 
     def test_perimeter_small(self):
         res = triangle.perimeter(0.001, 0.001, 0.001)
-        self.assertAlmostEqual(res, 0.003)
+        self.assertEqual(res, 0.003)
 
     def test_perimeter_big(self):
         res = triangle.perimeter(1000000, 1000000, 1000000)
@@ -459,7 +458,3 @@ class TriangleTestCase(unittest.TestCase):
     def test_perimeter_none(self):
         with self.assertRaises(TypeError):
             triangle.perimeter(None, 4, 5)
-
-
-if __name__ == "__main__":
-    unittest.main()
